@@ -1,0 +1,147 @@
+{
+    "cookies": [
+        {
+            "name": "abRequestId",
+            "value": "5cfc72b7-c8a7-5d01-a570-222baaef18db",
+            "domain": ".xiaohongshu.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "xsecappid",
+            "value": "xhs-pc-web",
+            "domain": ".xiaohongshu.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "a1",
+            "value": "19bffcecd9cju56kkfyqzb9i349j1kmhmwwqnth6l30000369190",
+            "domain": ".xiaohongshu.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "webId",
+            "value": "6c9635c2ebbccb829920d9e03c5c515c",
+            "domain": ".xiaohongshu.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "gid",
+            "value": "yjDiiSi8qS68yjDiiSdSfE9xjSV72KTTivAuEK1Dj3q4jAq8VyT6xI888qKjyj88442d0jDi",
+            "domain": ".xiaohongshu.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "webBuild",
+            "value": "5.11.0",
+            "domain": ".xiaohongshu.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "loadts",
+            "value": "1771595986059",
+            "domain": ".xiaohongshu.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "unread",
+            "value": "{%22ub%22:%226997ad7600000000280091f2%22%2C%22ue%22:%2269954d35000000001a031de5%22%2C%22uc%22:25}",
+            "domain": ".xiaohongshu.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "websectiga",
+            "value": "f47eda31ec99545da40c2f731f0630efd2b0959e1dd10d5fedac3dce0bd1e04d",
+            "domain": ".xiaohongshu.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "sec_poison_id",
+            "value": "36a61b92-2e9c-45e6-a4f4-2370f765c6c8",
+            "domain": ".xiaohongshu.com",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        }
+    ],
+    "origins": [
+        {
+            "origin": "https://www.xiaohongshu.com",
+            "localStorage": [
+                {
+                    "name": "MF_STATISTICS",
+                    "value": "{\"timestamp\":1771595971716,\"visitTimes\":1,\"readFeedCount\":0}"
+                },
+                {
+                    "name": "dsllt",
+                    "value": "1771595991398"
+                },
+                {
+                    "name": "XHS_STRATEGY_BOX",
+                    "value": "{\"firstVisit-\":false}"
+                },
+                {
+                    "name": "HOME_FEED_CURSOR_SCORE",
+                    "value": "1.7715962819700022E9"
+                },
+                {
+                    "name": "b1b1",
+                    "value": "1"
+                },
+                {
+                    "name": "p1",
+                    "value": "3"
+                },
+                {
+                    "name": "xhs-pc-theme",
+                    "value": "system"
+                },
+                {
+                    "name": "xhs-pc-search-history-5f53432a000000000101dcf7",
+                    "value": "[]"
+                },
+                {
+                    "name": "xhs_context_networkQuality",
+                    "value": "ACCEPTABLE"
+                }
+            ]
+        }
+    ]
+}
